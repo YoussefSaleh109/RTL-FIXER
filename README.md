@@ -1,14 +1,13 @@
-## README
-
-This is the same text as the new `README.md` in the folder. If you paste it into GitHub's editor, the headings and lists need their markdown symbols, so uploading the file itself is easier.
-
 # RTL Fixer
 
 Mixed Arabic and English text, in the right order, on any website.
 
-When Arabic and English are written together, browsers often show the words in the wrong order, put the punctuation on the wrong side and align the text to the wrong edge. RTL Fixer finds those blocks and gives each one the direction of the language it is written in. It works by itself on every site.
+When Arabic and English are written together, browsers often show the words in the wrong order,
+put the punctuation on the wrong side and align the text to the wrong edge. RTL Fixer finds those
+blocks and gives each one the direction of the language it is written in. It works by itself on
+every site.
 
-*(image: docs/before-after.png)*
+![Before and after: mixed Arabic and English lines, list and table](docs/before-after.png)
 
 ## Features
 
@@ -43,9 +42,9 @@ To update: download the new version, replace the folder, and press the reload ar
   - **Always RTL**: any block with an Arabic word is shown right-to-left.
   - **Off**: the site is shown as its authors made it.
 - The popup also shows how many blocks were fixed on the page.
-- **Alt+Shift+R** turns the current site on or off. Change it at `chrome://extensions/shortcuts`.
 
-*(image: docs/popup.png)*
+<img src="docs/popup.png" alt="RTL Fixer popup" width="320">
+- **Alt+Shift+R** turns the current site on or off. Change it at `chrome://extensions/shortcuts`.
 
 ## How it decides
 
@@ -78,7 +77,12 @@ No build step and no dependencies.
 - `npm run test:browser`: loads the extension in headless Chrome and checks the pages in `test/pages/`. It needs `puppeteer-core` and Chrome; set `PUPPETEER_CORE` and `CHROME` if they are not in the default places.
 - `npm run icons`: redraws the icons (Python + Pillow).
 
+## Credits
+
+Built after studying ekrako/bidi, BNhashem16/bidi-fixer, OAbouHajar/AutoRTL and EzzEl-Din/arabic-rtl-fixer.
+The link and email pattern in `src/detect.js` comes from ekrako/bidi, MIT License, Copyright (c) 2026 Eran Krakovsky
+(see `THIRD_PARTY_LICENSE-ekrako-bidi.txt`).
+
 ## License
 
 MIT
-
