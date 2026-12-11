@@ -82,7 +82,3 @@ No build step and no dependencies.
 
 MIT
 
-
-
-- **Test files:** the pages in `test/pages/` and the before/after screenshot use sample sentences with an internal server name (`sh-stage-new`), a colleague's first name and our support email. None of that is secret, but if you'd rather not publish it, tell me and I'll swap in neutral sample text.
-- **Licence files:** keep `LICENSE` and `THIRD_PARTY_LICENSE-ekrako-bidi.txt` in the upload.
